@@ -1,0 +1,12 @@
+streamlit
+google-generativeai
+spacy
+nltk
+scikit-learn
+xgboost
+pandas
+numpy
+plotly
+python-dotenv
+PyMuPDF
+reportlab

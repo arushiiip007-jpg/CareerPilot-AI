@@ -1,0 +1,10 @@
+venv/
+.env
+__pycache__/
+*.pyc
+careerpilot.db
+placement_model.pkl
+*.pdf
+resume_analyzer_old.py
+fix.py
+test_key.py
